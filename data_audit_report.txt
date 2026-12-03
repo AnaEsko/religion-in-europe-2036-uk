@@ -1,0 +1,7 @@
+# Data audit — Great Britain
+- EVS rows/columns: (224434, 635)
+- WVS rows/columns: (442473, 732)
+- EVS has S020: True
+- WVS has S020: True
+- EVS has F024/F028/F050: ['F024', 'F028', 'F050']
+- WVS has F024/F028/F050: ['F024', 'F028', 'F050']
