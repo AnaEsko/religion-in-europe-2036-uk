@@ -34,3 +34,6 @@ Generational replacement is the primary structural driver of secularization in G
 | Practising (`F028`) | 15.3% (2022) | 13.4 | 15.7 | **14.5%** (baseline blend; range 13.4%–15.7%) |
 
 - **Key caveat on `belonging` (`F024`):** Because `F024` is missing (`NaN`) in the 2022 WVS wave for Great Britain, raw linear extrapolation produces a distorted `0.0%` value. For `belonging`, the cohort-composition estimate (`44.4%`) and a cautious analytical range (`35.0%–44.4%`) are more reliable than the unadjusted baseline average.
+
+## 5. Personal Conclusion
+For me, the main point is that “believing”, “belonging” and “practicing regularly” are not the same thing: even when formal religious ties and church attendance are low, a certain segment of the population still retains their spirituality. Looking toward 2036, this gap makes perfect sense: there are few active practitioners left, yet the broader numbers remain surprisingly varied.
